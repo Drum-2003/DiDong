@@ -1,0 +1,9 @@
+
+{
+    "code-runner.executorMap": {
+        "dart": "cd $dir && flutter run -d chrome"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.ignoreSelection": true
+}
